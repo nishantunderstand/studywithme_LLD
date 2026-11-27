@@ -1,3 +1,14 @@
+
+- Code Restructure
+- Saturday, November 28, 2026 02:17 AM
+
+![New Approach](Resources/New_Approach.png)
+![Old Approach](Resources/Old_Approach.png)
+
+
+
+---
+
 Wednesday, September 30, 2026 11:57:15 PM
 
 In Each SOLID.
@@ -19,3 +30,5 @@ But i am finally back
 ---
 
 git pull; git add .; git commit -m "New Hope"; git push; git status;
+
+
