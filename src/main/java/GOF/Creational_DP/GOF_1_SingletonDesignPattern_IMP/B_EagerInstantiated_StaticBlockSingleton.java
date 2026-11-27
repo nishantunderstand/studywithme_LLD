@@ -1,4 +1,4 @@
-package GOF_1_SingletonDesignPattern_IMP;
+package GOF.Creational_DP.GOF_1_SingletonDesignPattern_IMP;
 
 /**
  * Created : 2026-08-05 00:36:12
