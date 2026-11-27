@@ -1,4 +1,4 @@
-package $__101_RateLimiter;
+package LLD_Code.$__101_RateLimiter;
 
 class FixedWindowRateLimiter_L1 {
     int limit = 5;

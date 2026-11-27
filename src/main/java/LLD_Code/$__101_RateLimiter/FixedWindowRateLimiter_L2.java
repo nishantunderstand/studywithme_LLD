@@ -1,4 +1,4 @@
-package $__101_RateLimiter;
+package LLD_Code.$__101_RateLimiter;
 
 /**
  * counter

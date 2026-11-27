@@ -1,4 +1,24 @@
 
+
+Client.java : Use this kind of File name to call the Code 
+Main.java : 
+
+
+
+---
+
+
+https://www.youtube.com/watch?v=yIYMN74MlX0
+- Write Code in 1 File 
+- I Like his Style
+- Why do i write code in 1 line not in seperate file...
+
+
+
+
+
+---
+
 - Code Restructure
 - Saturday, November 28, 2026 02:17 AM
 

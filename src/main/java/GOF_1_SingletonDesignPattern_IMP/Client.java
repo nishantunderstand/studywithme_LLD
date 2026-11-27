@@ -1,11 +1,11 @@
-package GOF.GOF_1_SingletonDesignPattern_IMP;
+package GOF_1_SingletonDesignPattern_IMP;
 
 /**
  * Created : 2026-08-15 12:16:00
  */
 
 
-public class Main {
+public class Client {
     public static void main(String[] args) {
         G_EnumSingleton obj1 = G_EnumSingleton.INSTANCE;
         G_EnumSingleton obj2 = G_EnumSingleton.INSTANCE;
