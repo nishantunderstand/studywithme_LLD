@@ -1,6 +1,4 @@
-package GOF.Creational_DP.GOF_5_BuilderDesignPattern.MapBasedApproach;
-
-import java.util.Map;
+package GOF.Creational_DP.GOF_5_BuilderDesignPattern._1_ConstructorBasedApproach;
 
 public class Student {
     private long id;
@@ -32,12 +30,7 @@ public class Student {
     }
 
 
-    public Student(Map<String,Object> map){
-        if(map.containsKey("id")) this.id = (long) map.get("id");
-        if(map.containsKey("fname")) this.fname = (String) map.get("fname");
-        if(map.containsKey("lname")) this.lname = (String) map.get("lname");
-        if(map.containsKey("marks")) this.marks = (int) map.get("marks");
-    }
+
 
     @Override
     public String toString() {

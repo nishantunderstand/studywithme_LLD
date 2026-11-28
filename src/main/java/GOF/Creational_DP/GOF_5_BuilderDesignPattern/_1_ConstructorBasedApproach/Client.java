@@ -1,7 +1,4 @@
-package GOF.Creational_DP.GOF_5_BuilderDesignPattern.ConstructorBasedApproach;
-
-import java.util.HashMap;
-import java.util.Map;
+package GOF.Creational_DP.GOF_5_BuilderDesignPattern._1_ConstructorBasedApproach;
 
 public class Client {
     public static void main(String[] args) {
