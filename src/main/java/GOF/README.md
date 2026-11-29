@@ -5,7 +5,7 @@
 - [ ] 2. Factory Method
 - [ ] 3. Abstract Factory
 - [ ] 4. Builder Design Pattern
-- [ ] 5. Prototype
+- [ ] 5. Prototype 
 
 ## 2. Structural Design Patterns
 - [ ] 6. Adapter
@@ -34,5 +34,3 @@
 
 ## Additional Design Patterns
 - [ ] Registry Pattern (Creational / Object Management)
-
----
