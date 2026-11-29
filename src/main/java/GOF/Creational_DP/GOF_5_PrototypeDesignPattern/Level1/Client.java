@@ -1,4 +1,4 @@
-package GOF.Creational_DP.GOF_5_PrototypeDesignPattern;
+package GOF.Creational_DP.GOF_5_PrototypeDesignPattern.Level1;
 
 public class Client {
     public static void main(String[] args) {

@@ -37,6 +37,11 @@
 **Total: 23 GoF Design Patterns**
 
 
+## Additional Design Patterns
+
+- [ ] Registry Pattern (Creational / Object Management)
+
+
 -----------------------------
 
 
@@ -68,4 +73,3 @@ mkdir GOF_20_StateDesignPattern
 mkdir GOF_21_StrategyDesignPattern
 mkdir GOF_22_TemplateMethodDesignPattern
 mkdir GOF_23_VisitorDesignPattern
-
