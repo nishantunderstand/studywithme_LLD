@@ -1,5 +1,4 @@
-
-- [GOF_1_SingletonDesignPattern](src/main/java/GOF/Creational_DP/GOF_1_SingletonDesignPattern)
+- [Creational_DP](src/main/java/GOF/Creational_DP)
 
 ---
 
