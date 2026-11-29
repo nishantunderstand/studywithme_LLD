@@ -1,7 +1,5 @@
 package GOF.Creational_DP.GOF_5_PrototypeDesignPattern.Level1;
 
-
-
 public class Student implements Prototype<Student> {
     private int id;
     private String fname;
