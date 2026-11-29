@@ -1,4 +1,4 @@
-package GOF.Creational_DP.GOF_5_BuilderDesignPattern._2_MapBasedApproach;
+package GOF.Creational_DP.GOF_4_BuilderDesignPattern._2_MapBasedApproach;
 
 import java.util.HashMap;
 import java.util.Map;

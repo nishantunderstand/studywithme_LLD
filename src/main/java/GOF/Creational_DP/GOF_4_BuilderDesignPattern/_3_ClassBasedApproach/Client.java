@@ -1,4 +1,4 @@
-package GOF.Creational_DP.GOF_5_BuilderDesignPattern._3_ClassBasedApproach;
+package GOF.Creational_DP.GOF_4_BuilderDesignPattern._3_ClassBasedApproach;
 
 public class Client {
     public static void main(String[] args) {

@@ -1,4 +1,4 @@
-package GOF.GOF_2_StrategyDesignPattern;
+package GOF.C_Behavioral_DP.GOF_2_StrategyDesignPattern;
 
 public class UPIPayment implements PaymentStrategy {
 

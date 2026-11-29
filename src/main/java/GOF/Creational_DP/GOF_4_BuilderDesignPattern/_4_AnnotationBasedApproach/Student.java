@@ -1,7 +1,7 @@
-package GOF.Creational_DP.GOF_5_BuilderDesignPattern._4_RecordClassBasedApproach;
+package GOF.Creational_DP.GOF_4_BuilderDesignPattern._4_AnnotationBasedApproach;
 
 
-// Change is Here ==================
+@WithBuilder
 public record Student(
         long id,
         String fname,

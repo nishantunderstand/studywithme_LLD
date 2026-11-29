@@ -1,4 +1,4 @@
-package GOF.GOF_3_FactoryDesignPattern;
+package GOF.Creational_DP.GOF_3_FactoryDesignPattern;
 
 public class _Start {
 

@@ -1,4 +1,4 @@
-package GOF.Creational_DP.GOF_5_BuilderDesignPattern._1_ConstructorBasedApproach;
+package GOF.Creational_DP.GOF_4_BuilderDesignPattern._1_ConstructorBasedApproach;
 
 public class Student {
     private long id;

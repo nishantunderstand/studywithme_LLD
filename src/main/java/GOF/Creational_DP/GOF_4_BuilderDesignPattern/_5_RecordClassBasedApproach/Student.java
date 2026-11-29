@@ -1,11 +1,13 @@
-package GOF.Creational_DP.GOF_5_BuilderDesignPattern._3_ClassBasedApproach;
+package GOF.Creational_DP.GOF_4_BuilderDesignPattern._5_RecordClassBasedApproach;
 
-public class Student {
-    // 1. Immutable Field
-    private final long id;
-    private final String fname;
-    private final String lname;
-    private final int marks;
+
+// Change is Here ==================
+public record Student(
+        long id,
+        String fname,
+        String lname,
+        int marks
+) {
 
     // Static Getter Method for Builder
     // 2. Static Method Factory
@@ -13,30 +15,6 @@ public class Student {
         return new StudentBuilder();
     }
 
-    // Constructor : All Args
-    // 3. Private All Args Constuructor
-    private Student(StudentBuilder builder) {
-        this.id = builder.id;
-        this.fname = builder.fname;
-        this.lname = builder.lname;
-        this.marks = builder.marks;
-    }
-    // 4. Getter
-    public long getId() {
-        return id;
-    }
-
-    public String getFname() {
-        return fname;
-    }
-
-    public String getLname() {
-        return lname;
-    }
-
-    public int getMarks() {
-        return marks;
-    }
 
     // 5. ToStirng Optional
     @Override
@@ -79,8 +57,11 @@ public class Student {
             return this;
         }
         // ============== Student Class Hi Return it
+
+
+        // Change is here =====================
         public Student build(){
-            return new Student(this);
+            return new Student(id,fname,lname,marks); //<--
         }
     }
 }

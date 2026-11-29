@@ -1,10 +1,5 @@
 # Gang of Four (GoF) Design Patterns
 
-
-
-GOF_CDP_1_SingletonDesignPattern
-
-
 ## 1. Creational Design Patterns
 
 - [ ] 1. Singleton Design Pattern
@@ -12,6 +7,8 @@ GOF_CDP_1_SingletonDesignPattern
 - [ ] 3. Abstract Factory
 - [ ] 4. Builder Design Pattern
 - [ ] 5. Prototype
+
+
 
 ## 2. Structural Design Patterns
 
@@ -38,3 +35,37 @@ GOF_CDP_1_SingletonDesignPattern
 - [ ] 23. Visitor
 
 **Total: 23 GoF Design Patterns**
+
+
+-----------------------------
+
+
+
+mkdir GOF_1_SingletonDesignPattern
+mkdir GOF_2_FactoryMethod
+mkdir GOF_3_AbstractFactory
+mkdir GOF_4_BuilderDesignPattern
+mkdir GOF_5_PrototypeDesignPattern
+
+
+mkdir GOF_6_AdapterDesignPattern
+mkdir GOF_7_BridgeDesignPattern
+mkdir GOF_8_CompositeDesignPattern
+mkdir GOF_9_DecoratorDesignPattern
+mkdir GOF_10_FacadeDesignPattern
+mkdir GOF_11_FlyweightDesignPattern
+mkdir GOF_12_ProxyDesignPattern
+
+
+mkdir GOF_13_ChainOfResponsibilityDesignPattern
+mkdir GOF_14_CommandDesignPattern
+mkdir GOF_15_InterpreterDesignPattern
+mkdir GOF_16_IteratorDesignPattern
+mkdir GOF_17_MediatorDesignPattern
+mkdir GOF_18_MementoDesignPattern
+mkdir GOF_19_ObserverDesignPattern
+mkdir GOF_20_StateDesignPattern
+mkdir GOF_21_StrategyDesignPattern
+mkdir GOF_22_TemplateMethodDesignPattern
+mkdir GOF_23_VisitorDesignPattern
+
