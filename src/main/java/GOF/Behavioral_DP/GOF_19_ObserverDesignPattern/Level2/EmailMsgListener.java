@@ -1,0 +1,14 @@
+package GOF.Behavioral_DP.GOF_19_ObserverDesignPattern.Level2;
+
+public class EmailMsgListener implements EventListener{
+    private final String email;
+
+    public EmailMsgListener(String email) {
+        this.email = email;
+    }
+
+    public void update(){
+        System.out.println("Send Email By Email "+ email);
+    }
+
+}

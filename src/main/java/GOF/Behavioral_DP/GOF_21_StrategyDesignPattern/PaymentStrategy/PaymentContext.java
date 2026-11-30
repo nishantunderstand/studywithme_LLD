@@ -1,4 +1,4 @@
-package GOF.C_Behavioral_DP.GOF_2_StrategyDesignPattern;
+package GOF.Behavioral_DP.GOF_21_StrategyDesignPattern.PaymentStrategy;
 
 public class PaymentContext {
 

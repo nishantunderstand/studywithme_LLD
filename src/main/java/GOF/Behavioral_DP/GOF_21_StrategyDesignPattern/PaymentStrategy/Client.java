@@ -1,16 +1,9 @@
-package GOF.C_Behavioral_DP.GOF_2_StrategyDesignPattern;
+package GOF.Behavioral_DP.GOF_21_StrategyDesignPattern.PaymentStrategy;
 
 public class Client {
-
     public static void main(String[] args) {
-
         PaymentStrategy creditCard = new CreditCardPayment();
-        PaymentStrategy upi = new UPIPayment();
-
         PaymentContext paymenetContext = new PaymentContext(creditCard);
-        paymenetContext.executePayment();
-
-        paymenetContext.setPaymentStrategy(upi);
         paymenetContext.executePayment();
     }
 }
