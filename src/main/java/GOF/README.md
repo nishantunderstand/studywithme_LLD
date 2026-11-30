@@ -1,11 +1,11 @@
 # Gang of Four (GoF) Design Patterns
 
 ## 1. Creational Design Patterns
-- [ ] 1. Singleton Design Pattern
+- [ ] 1. Singleton Design Pattern  🤔🤔🤔
 - [ ] 2. Factory Method
 - [ ] 3. Abstract Factory
-- [ ] 4. Builder Design Pattern
-- [ ] 5. Prototype 
+- [ ] 4. Builder Design Pattern  🤔🤔🤔
+- [ ] 5. Prototype  🤔🤔🤔
 
 ## 2. Structural Design Patterns
 - [ ] 6. Adapter
@@ -25,7 +25,7 @@
 - [ ] 18. Memento
 - [ ] 19. Observer
 - [ ] 20. State
-- [ ] 21. Strategy
+- [ ] 21. Strategy  👈👈👈👈👈
 - [ ] 22. Template Method
 - [ ] 23. Visitor
 
