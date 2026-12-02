@@ -1,4 +1,0 @@
-cd ~/workspace
-zip -r my-project.zip . -x "*/.git/*"
-cd ~/workspace && zip -r my-project.zip . -x "*/.git/*" "*.class"
-(for /r %f in (*.java) do @type "%f" & echo.) > Merged.txt
