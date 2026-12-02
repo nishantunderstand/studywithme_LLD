@@ -40,8 +40,6 @@ class NotificationService {
 }
 
 
-
-
 public class Client {
     public static void main(String[] args) {
         EmailNotification emailNotification = new EmailNotification("Aman");
