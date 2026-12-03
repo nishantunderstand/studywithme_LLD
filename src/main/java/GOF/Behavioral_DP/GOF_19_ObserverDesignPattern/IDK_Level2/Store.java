@@ -1,4 +1,4 @@
-package GOF.Behavioral_DP.GOF_19_ObserverDesignPattern.Level1;
+package GOF.Behavioral_DP.GOF_19_ObserverDesignPattern.IDK_Level2;
 
 public class Store {
     private final NotificationService notificationService;

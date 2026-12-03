@@ -1,10 +1,10 @@
-package GOF.Behavioral_DP.GOF_19_ObserverDesignPattern.Level2;
+package GOF.Behavioral_DP.GOF_19_ObserverDesignPattern.IDK_Level1;
 
 import java.util.ArrayList;
 import java.util.List;
 
 public class NotificationService {
-    private final List<EventListener> customers;
+    private final List<EmailMsgListener> customers;
 
     // 1. Default Argument
     public NotificationService() {
@@ -12,7 +12,7 @@ public class NotificationService {
     }
 
     // 1 : Add Only If It is Absent || Don't Bindily Add to the list
-    public void subscribe(EventListener listener){
+    public void subscribe(EmailMsgListener listener){
         System.out.println("Added to Subscription : "+ listener);
         customers.add(listener);
     }

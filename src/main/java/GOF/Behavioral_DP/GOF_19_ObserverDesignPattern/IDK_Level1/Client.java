@@ -1,4 +1,4 @@
-package GOF.Behavioral_DP.GOF_19_ObserverDesignPattern.Level1;
+package GOF.Behavioral_DP.GOF_19_ObserverDesignPattern.IDK_Level1;
 
 public class Client {
     public static void main(String[] args) {

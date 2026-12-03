@@ -1,4 +1,4 @@
-package GOF.Behavioral_DP.GOF_19_ObserverDesignPattern.Level2;
+package GOF.Behavioral_DP.GOF_19_ObserverDesignPattern.IDK_Level2;
 
 public class SMSMsgListener implements EventListener{
     private final String message;
