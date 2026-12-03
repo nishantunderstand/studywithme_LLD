@@ -1,0 +1,29 @@
+package GOF.A_Creational_DP.GOF_5_PrototypeDesignPattern.Level1;
+
+public class Student implements Prototype<Student> {
+    private int id;
+    private String fname;
+    private String lname;
+    private int marks;
+
+
+    public Student(int id, String fname, String lname, int marks) {
+        this.id = id;
+        this.fname = fname;
+        this.lname = lname;
+        this.marks = marks;
+    }
+
+    // Copy Constructor
+    public Student(Student other) {
+        this.id = other.id;
+        this.fname = other.fname;
+        this.lname = other.lname;
+        this.marks = other.marks;
+    }
+
+    @Override
+    public Student clone() {
+        return new Student(this);
+    }
+}
