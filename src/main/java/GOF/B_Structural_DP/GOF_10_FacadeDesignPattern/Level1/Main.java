@@ -61,7 +61,6 @@ class Security{
     }
 }
 
-
 class AC{
     public void setTemperature(int temparature){
         System.out.println("Set the Temperature : "+ temparature);
