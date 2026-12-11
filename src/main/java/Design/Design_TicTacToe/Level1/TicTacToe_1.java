@@ -1,4 +1,4 @@
-package Design.Design_TicTacToe;
+package Design.Design_TicTacToe.Level1;
 
 import java.util.Scanner;
 

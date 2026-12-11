@@ -5,8 +5,7 @@ public class Student implements Prototype<Student> {
     private String fname;
     private String lname;
     private int marks;
-
-
+    // 1. Public Constructor
     public Student(int id, String fname, String lname, int marks) {
         this.id = id;
         this.fname = fname;
@@ -14,8 +13,8 @@ public class Student implements Prototype<Student> {
         this.marks = marks;
     }
 
-    // Copy Constructor
-    public Student(Student other) {
+    // 2. Copy Constructor Private
+    private Student(Student other) {
         this.id = other.id;
         this.fname = other.fname;
         this.lname = other.lname;

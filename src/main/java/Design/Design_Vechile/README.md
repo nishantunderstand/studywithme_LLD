@@ -1,4 +1,4 @@
-Design a Vechile
+~~Design a Vechile
 
 - Entity Based System
 
@@ -11,10 +11,17 @@ Design a Vechile
 - Engine HorsePower : 660 / 1000
 - Transmission : 4 Gear , 5 Gear , 7 Gear
 
-
 ---
 
 Vechile HAS-A Door
 Vechile HAS-A Mirror
 Vechile Type EV, PETROL
 Vechile HAS 4 Tire
+
+----------------------------------
+
+Vechile 
+- Entity Management System
+- CLI
+- InMemory System~~
+

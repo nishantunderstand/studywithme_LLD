@@ -1,4 +1,4 @@
-package Design.Design_TicTacToe;
+package Design.Design_TicTacToe.Level1;
 
 // Main class with game loop
 import java.util.ArrayList;
