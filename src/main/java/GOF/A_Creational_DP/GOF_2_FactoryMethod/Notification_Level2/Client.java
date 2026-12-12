@@ -1,4 +1,4 @@
-package GOF.A_Creational_DP.GOF_2_FactoryMethod.Notification_Level2A;
+package GOF.A_Creational_DP.GOF_2_FactoryMethod.Notification_Level2;
 
 interface Notification{
     void sendNotification();

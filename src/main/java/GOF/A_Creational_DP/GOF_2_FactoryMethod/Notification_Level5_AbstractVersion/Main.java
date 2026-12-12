@@ -1,4 +1,4 @@
-package GOF._1_Creational_DP.GOF_30_FactoryDesignPattern;
+package GOF.A_Creational_DP.GOF_2_FactoryMethod.Notification_Level5_AbstractVersion;
 
 interface Notification{
     void send();

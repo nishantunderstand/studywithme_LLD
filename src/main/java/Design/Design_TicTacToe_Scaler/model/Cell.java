@@ -1,9 +1,10 @@
 package Design.Design_TicTacToe_Scaler.model;
 
 import Design.Design_TicTacToe_Scaler.model.enums.CellState;
+import Design.Design_TicTacToe_Scaler.model.player.Player;
 
-public class
-Cell {
+// 2-A
+public class Cell {
     private int row;
     private int col;
     private CellState cellState;

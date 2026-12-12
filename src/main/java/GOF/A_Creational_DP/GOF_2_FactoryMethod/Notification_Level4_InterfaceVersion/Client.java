@@ -1,4 +1,4 @@
-package GOF.A_Creational_DP.GOF_2_FactoryMethod.Notification_Level2B;
+package GOF.A_Creational_DP.GOF_2_FactoryMethod.Notification_Level4_InterfaceVersion;
 
 abstract class Notification{
     private String sender;
@@ -37,24 +37,30 @@ class SMSNotification extends Notification{
     }
 }
 
-class NotificationService {
-    private Notification notification;
-    public NotificationService(Notification notification) {
-        this.notification = notification;
-    }
-    public void sendNotificationToAll(){
-        notification.sendNotification();
+abstract class NotificationFactory{
+    abstract Notification createNotification(String sender);
+}
+
+class EmailNotificationFactory extends NotificationFactory{
+    @Override
+    Notification createNotification(String sender) {
+        return new EmailNotification(sender);
     }
 }
 
+class SMSNotificationFactory extends NotificationFactory{
+    @Override
+    Notification createNotification(String sender) {
+        return new SMSNotification(sender);
+    }
+}
 
 public class Client {
     public static void main(String[] args) {
         System.out.println("====== Tuesday, December 1, 2026 9:25:00 PM ======");
-        Notification notification = new SMSNotification("Aman");
-        NotificationService notificationService = new NotificationService(notification);
-        notificationService.sendNotificationToAll();
-
+        NotificationFactory factory = new EmailNotificationFactory();
+        Notification notification  = factory.createNotification("Aman");
+        notification.sendNotification();
     }
 }
 

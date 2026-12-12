@@ -37,30 +37,24 @@ class SMSNotification extends Notification{
     }
 }
 
-abstract class NotificationFactory{
-    abstract Notification createNotification(String sender);
-}
-
-class EmailNotificationFactory extends NotificationFactory{
-    @Override
-    Notification createNotification(String sender) {
-        return new EmailNotification(sender);
+class NotificationService {
+    private Notification notification;
+    public NotificationService(Notification notification) {
+        this.notification = notification;
+    }
+    public void sendNotificationToAll(){
+        notification.sendNotification();
     }
 }
 
-class SMSNotificationFactory extends NotificationFactory{
-    @Override
-    Notification createNotification(String sender) {
-        return new SMSNotification(sender);
-    }
-}
 
 public class Client {
     public static void main(String[] args) {
         System.out.println("====== Tuesday, December 1, 2026 9:25:00 PM ======");
-        NotificationFactory factory = new EmailNotificationFactory();
-        Notification notification  = factory.createNotification("Aman");
-        notification.sendNotification();
+        Notification notification = new SMSNotification("Aman");
+        NotificationService notificationService = new NotificationService(notification);
+        notificationService.sendNotificationToAll();
+
     }
 }
 

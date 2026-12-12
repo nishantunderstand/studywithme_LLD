@@ -1,0 +1,51 @@
+package Design.Design_TicTacToe_Scaler.model.player;
+
+import Design.Design_TicTacToe_Scaler.model.Symbol;
+import Design.Design_TicTacToe_Scaler.model.enums.PlayerType;
+
+// 3
+public abstract class Player {
+    private String name;
+    private int playerId;
+    private Symbol symbol;
+    private PlayerType playerType;
+
+    public Player(String name, int playerId, Symbol symbol, PlayerType playerType) {
+        this.name = name;
+        this.playerId = playerId;
+        this.symbol = symbol;
+        this.playerType = playerType;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public int getPlayerId() {
+        return playerId;
+    }
+
+    public void setPlayerId(int playerId) {
+        this.playerId = playerId;
+    }
+
+    public Symbol getSymbol() {
+        return symbol;
+    }
+
+    public void setSymbol(Symbol symbol) {
+        this.symbol = symbol;
+    }
+
+    public PlayerType getPlayerType() {
+        return playerType;
+    }
+
+    public void setPlayerType(PlayerType playerType) {
+        this.playerType = playerType;
+    }
+}
