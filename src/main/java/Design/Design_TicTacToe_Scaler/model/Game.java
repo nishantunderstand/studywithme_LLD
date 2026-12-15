@@ -27,6 +27,7 @@ public class Game {
         this.gameState = GameState.IN_PROGRESS;
         this.winningStrategies = winningStrategies;
     }
+
     // Builder Design Pattern
     public static Builder getBuilder(){
         return new Builder();
