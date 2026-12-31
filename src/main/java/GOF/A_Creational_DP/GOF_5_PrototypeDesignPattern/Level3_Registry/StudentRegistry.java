@@ -1,4 +1,4 @@
-package GOF.A_Creational_DP.GOF_5_PrototypeDesignPattern.Level3;
+package GOF.A_Creational_DP.GOF_5_PrototypeDesignPattern.Level3_Registry;
 
 import java.util.HashMap;
 import java.util.Map;
