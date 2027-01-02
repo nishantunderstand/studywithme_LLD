@@ -34,3 +34,5 @@
 
 ## Additional Design Patterns
 - [ ] Registry Pattern (Creational / Object Management)
+
+

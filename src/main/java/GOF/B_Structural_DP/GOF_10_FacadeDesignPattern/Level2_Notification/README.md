@@ -1,0 +1,1 @@
+"Design a notification module for an e-commerce app. When an order ships, the user should get an email and a push notification. When they log in, they should get an OTP by SMS. Each channel has its own service with a different API. Client code should be able to send these notifications without knowing which channels are used or how they work."
